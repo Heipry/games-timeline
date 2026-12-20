@@ -7,3 +7,7 @@ Los datos siguen alojados en **Google Sheets** y se consumen directamente en for
 ## Estructura del proyecto
 
 El repositorio contiene únicamente archivos estáticos extraídos del paquete compilado de `@knight-lab/timelinejs`
+
+## URL en GitHub Pages
+
+https://heipry.github.io/games-timeline/
